@@ -1,0 +1,73 @@
+{
+  "name": "calendar-system",
+  "version": "1.0.0",
+  "description": "Calendar System Modularized",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    },
+    "./lunar": {
+      "types": "./dist/lunar/index.d.ts",
+      "import": "./dist/lunar/index.mjs",
+      "require": "./dist/lunar/index.js"
+    },
+    "./solar": {
+      "types": "./dist/solar/index.d.ts",
+      "import": "./dist/solar/index.mjs",
+      "require": "./dist/solar/index.js"
+    },
+    "./rabByung": {
+      "types": "./dist/rabByung/index.d.ts",
+      "import": "./dist/rabByung/index.mjs",
+      "require": "./dist/rabByung/index.js"
+    },
+    "./sixtyCycle": {
+      "types": "./dist/sixtyCycle/index.d.ts",
+      "import": "./dist/sixtyCycle/index.mjs",
+      "require": "./dist/sixtyCycle/index.js"
+    },
+    "./festival": {
+      "types": "./dist/festival/index.d.ts",
+      "import": "./dist/festival/index.mjs",
+      "require": "./dist/festival/index.js"
+    },
+    "./eightChar": {
+      "types": "./dist/eightChar/index.d.ts",
+      "import": "./dist/eightChar/index.mjs",
+      "require": "./dist/eightChar/index.js"
+    },
+    "./culture": {
+      "types": "./dist/culture/index.d.ts",
+      "import": "./dist/culture/index.mjs",
+      "require": "./dist/culture/index.js"
+    },
+    "./base": {
+      "types": "./dist/base/index.d.ts",
+      "import": "./dist/base/index.mjs",
+      "require": "./dist/base/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "calendar",
+    "lunar",
+    "solar"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "opencc-js": "^1.0.5",
+    "ts-morph": "^25.0.1",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.3"
+  }
+}
